@@ -3,25 +3,27 @@ Portofolio Proyek Erlina Nainggolan
 Halo! Saya Erlina Nainggolan, mahasiswa D3 Teknologi Komputer dari Institut Teknologi Del.  
 Berikut adalah beberapa proyek yang telah saya kerjakan selama masa kuliah dan pengembangan mandiri. Proyek proyek ini mencakup berbagai topik mulai dari IoT, cloud computing, game development, hingga pengolahan data menggunakan database.
 
-  IoTDashboardBackend  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/IoTDashboardBackend)
-Project backend untuk sistem dashboard IoT, menggunakan Node.js dan MQTT untuk mengelola komunikasi antara perangkat IoT dan server, serta menyimpan data sensor secara realtime.
 Cloud Dashboard Erlina  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/clouddashboarderlina)
+https://github.com/Erlina130104/cloud-dashboard-erlina
 Aplikasi dashboard berbasis cloud untuk menampilkan data sensor atau perangkat, menggunakan frontend web modern untuk menampilkan grafik dan data yang userfriendly.
+
 Kamus Bahasa InggrisBatak  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/KamusBahasaInggrisBatak)
+https://github.com/Erlina130104/Kamus-Bahasa-Inggris-Batak-
 Aplikasi kamus dua arah (Bahasa Inggris ↔ Batak).  
 Dibuat dengan Python dan interface GUI menggunakan Tkinter. Tujuannya untuk membantu pelestarian bahasa Batak dan pembelajaran bahasa.
+
 Designing, Building, and Managing Databases Using MySQL  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/DesigningbuildingandmanagingdatabasesusingMySQL
+https://github.com/Erlina130104/Designing-building-and-managing-databases-using-MySQL
 Proyek yang menunjukkan kemampuan desain dan manajemen database, mencakup skema ERD, pembuatan tabel, relasi antar tabel, serta query SQL (DML dan DDL).
+
 Game Batu Gunting Kertas Multiplayer  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/GameBatuGuntingKertasMultiplayerdenganThreadSharedMemory)
+https://github.com/Erlina130104/-Game-Batu-Gunting-Kertas-Multiplayer-dengan-Thread-Shared-Memory-
 Permainan klasik "Batu Gunting Kertas" dengan fitur multiplayer, menggunakan threading dan shared memory di lingkungan C/Linux untuk sinkronisasi antar pemain.
- Fire and Gas Detection  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/FireandGasDetection)
+ 
+Fire and Gas Detection  
+https://github.com/Erlina130104/Fire-and-Gas-Detection
 Sistem deteksi dini untuk kebakaran dan kebocoran gas, menggunakan sensor gas dan api yang terhubung dengan mikrokontroler, serta tampilan data di dashboard.
+
 Dashboard Antrian Rumah Sakit  
-🔗 [Lihat di GitHub](https://github.com/Erlina130104/DashboardAntrianRumahSakit)
+https://github.com/Erlina130104/Dashboard-Antrian-Rumah-Sakit
 Dashboard visualisasi untuk sistem antrian rumah sakit, berguna untuk memantau jumlah pasien, nomor antrian, dan waktu tunggu secara realtime, meningkatkan efisiensi layanan.
