@@ -3,9 +3,7 @@ Portofolio Proyek Erlina Nainggolan
 Halo! Saya Erlina Nainggolan, mahasiswa D3 Teknologi Komputer dari Institut Teknologi Del.  
 Berikut adalah beberapa proyek yang telah saya kerjakan selama masa kuliah dan pengembangan mandiri. Proyek proyek ini mencakup berbagai topik mulai dari IoT, cloud computing, game development, hingga pengolahan data menggunakan database.
 
-Cloud Dashboard Erlina  
-https://github.com/Erlina130104/cloud-dashboard-erlina
-Aplikasi dashboard berbasis cloud untuk menampilkan data sensor atau perangkat, menggunakan frontend web modern untuk menampilkan grafik dan data yang userfriendly.
+Membangun aplikasi ERP berbasis web menggunakan Laravel, Vue.js, MySQL, dan REST API dengan 6 modul terintegrasi (Product, Transactions, Attendance, Employee, Feedback, Ticketing) untuk menampilkan dan mengelola data bisnis melalui dashboard interaktif.
 
 Kamus Bahasa InggrisBatak  
 https://github.com/Erlina130104/Kamus-Bahasa-Inggris-Batak-
